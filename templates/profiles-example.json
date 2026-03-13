@@ -1,0 +1,20 @@
+{
+  "devops": {
+    "defaultMode": "bypassPermissions",
+    "label": "DEVOPS",
+    "icon": "🔧",
+    "description": "Full autonomy for infrastructure ops (guardrails still active)"
+  },
+  "review": {
+    "defaultMode": "default",
+    "label": "REVIEW",
+    "icon": "👁️",
+    "description": "Read-only analysis mode — no writes, no executions"
+  },
+  "deploy": {
+    "defaultMode": "default",
+    "label": "DEPLOY",
+    "icon": "🚀",
+    "description": "Deployment mode — extra caution on production targets"
+  }
+}
