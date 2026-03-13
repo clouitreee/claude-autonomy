@@ -36,7 +36,7 @@ else
     TMP_DIR=$(mktemp -d)
     trap 'rm -rf "${TMP_DIR}"' EXIT
     echo -e "${BLUE}Cloning claude-autonomy...${NC}"
-    git clone --depth 1 https://github.com/robix0/claude-autonomy.git "${TMP_DIR}" 2>/dev/null
+    git clone --depth 1 https://github.com/clouitreee/claude-autonomy.git "${TMP_DIR}" 2>/dev/null
     SOURCE_DIR="${TMP_DIR}"
 fi
 

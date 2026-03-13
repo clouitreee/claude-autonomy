@@ -16,11 +16,11 @@ Claude Code's default permission system is binary: either you confirm everything
 
 ```bash
 # Option 1: Clone and install
-git clone https://github.com/robix0/claude-autonomy.git
+git clone https://github.com/clouitreee/claude-autonomy.git
 cd claude-autonomy && ./install.sh
 
 # Option 2: Direct install (curl)
-curl -fsSL https://raw.githubusercontent.com/robix0/claude-autonomy/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/clouitreee/claude-autonomy/main/install.sh | bash
 ```
 
 ## Commands
